@@ -1,0 +1,2 @@
+export const VIRTUAL_CANVAS_WIDTH = 4000;
+export const VIRTUAL_CANVAS_HEIGHT = 4000;

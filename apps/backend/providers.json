@@ -1,0 +1,10 @@
+{
+  "codeproxy": {
+    "id": "codeproxy",
+    "name": "CodeProxy",
+    "baseUrl": "https://codeproxy.dev/v1",
+    "apiType": "openai",
+    "enabled": true,
+    "apiKey": "sk-2f69eebee4ba948b210beec558d97445deba010e4f95d656d58af92a4aa35f49"
+  }
+}

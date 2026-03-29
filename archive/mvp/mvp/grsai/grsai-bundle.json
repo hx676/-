@@ -1,0 +1,97 @@
+{
+  "providers": [
+    {
+      "id": "grsai",
+      "name": "grsai",
+      "baseUrl": "https://grsai.dakka.com.cn",
+      "apiType": "custom",
+      "apiKey": "",
+      "useProxy": false,
+      "forceAsync": true,
+      "enabled": true
+    }
+  ],
+  "models": [
+    {
+      "id": "grsai-nano-banana-fast",
+      "providerId": "grsai",
+      "type": "Image",
+      "modelName": "nano-banana-fast",
+      "displayName": "GRSAI Nano Banana Fast",
+      "libraryId": "grsai-nano-banana-fast",
+      "enabled": true
+    }
+  ],
+  "modelLibrary": [
+    {
+      "id": "grsai-nano-banana-fast",
+      "modelName": "nano-banana-fast",
+      "displayName": "GRSAI Nano Banana Fast",
+      "type": "Image",
+      "apiType": "custom",
+      "requestTemplate": {
+        "enabled": true,
+        "endpoint": "/v1/draw/nano-banana",
+        "method": "POST",
+        "bodyType": "json",
+        "headers": {},
+        "query": {},
+        "files": {},
+        "body": {
+          "model": "{{modelName}}",
+          "prompt": "{{prompt}}",
+          "aspectRatio": "{{ratio}}",
+          "imageSize": "{{size}}",
+          "urls": "{{imageUrls}}",
+          "webHook": "-1",
+          "shutProgress": false
+        }
+      },
+      "asyncConfig": {
+        "enabled": true,
+        "requestIdPaths": [
+          "data.id",
+          "id"
+        ],
+        "pollIntervalMs": 1500,
+        "maxAttempts": 200,
+        "statusRequest": {
+          "enabled": true,
+          "endpoint": "/v1/draw/result",
+          "method": "POST",
+          "bodyType": "json",
+          "headers": {},
+          "body": {
+            "id": "{{requestId}}"
+          }
+        },
+        "statusPath": "data.status",
+        "successValues": [
+          "succeeded"
+        ],
+        "failureValues": [
+          "failed",
+          "error",
+          "canceled"
+        ],
+        "outputsRequest": {
+          "enabled": true,
+          "endpoint": "/v1/draw/result",
+          "method": "POST",
+          "bodyType": "json",
+          "headers": {},
+          "body": {
+            "id": "{{requestId}}"
+          }
+        },
+        "outputsPath": "data.results",
+        "outputsUrlField": "url",
+        "errorPath": "data.error"
+      },
+      "previewOverrideEnabled": false,
+      "previewOverridePatch": null,
+      "requestOverrideEnabled": false,
+      "requestOverridePatch": null
+    }
+  ]
+}

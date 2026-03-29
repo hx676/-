@@ -1,0 +1,27 @@
+{
+  "version": "2.5.7",
+  "projectName": "E2E Import",
+  "nodes": [
+    {
+      "id": "node-1",
+      "type": "text-node",
+      "x": 120,
+      "y": 140,
+      "width": 280,
+      "height": 200,
+      "settings": {
+        "text": "import-test"
+      }
+    }
+  ],
+  "connections": [],
+  "view": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1
+  },
+  "history": [],
+  "chatSessions": [],
+  "characterLibrary": [],
+  "timestamp": "2026-02-01T00:00:00.000Z"
+}

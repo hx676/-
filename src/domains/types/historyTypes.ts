@@ -1,0 +1,35 @@
+import type { GraphNode } from './graphTypes';
+
+export type HistoryItem = {
+  id: string;
+  type: 'image' | 'video' | 'chat' | string;
+  url?: string;
+  urls?: string[];
+  resultUrl?: string;
+  resultUrls?: string[];
+  originalUrl?: string;
+  prompt?: string;
+  status: 'generating' | 'completed' | 'failed' | string;
+  progress?: number;
+  errorMsg?: string | null;
+  remoteTaskId?: string | null;
+  time?: string;
+  modelName?: string;
+  modelId?: string;
+  width?: number;
+  height?: number;
+  ratio?: string | number;
+  sourceNodeId?: string;
+  startTime?: number;
+  durationMs?: number;
+  mjImages?: string[];
+  mjThumbnails?: string[];
+  selectedMjImageIndex?: number;
+  mjOriginalUrl?: string;
+  mjNeedsSplit?: boolean;
+  mjRatio?: string;
+  mjImageInfo?: Array<{ width?: number; height?: number; ratio?: string | number } | null>;
+  thumbnailUrl?: string | null;
+  apiConfig?: { modelId?: string; [key: string]: unknown };
+  sourceNode?: GraphNode | null;
+};

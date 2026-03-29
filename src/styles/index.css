@@ -1,0 +1,93 @@
+@import 'tailwindcss';
+@import '@xyflow/react/dist/style.css';
+@source "../../index.html";
+@source "../**/*.{js,jsx,ts,tsx}";
+
+:root {
+  color-scheme: dark;
+  --font-sans: 'SF Pro Text', 'SF Pro', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-3-5: 14px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-9: 36px;
+  --color-bg: #09090b;
+  --color-surface: #121214;
+  --color-surface-2: #18181b;
+  --color-border: #27272a;
+  --color-text: #e4e4e7;
+  --color-text-muted: #a1a1aa;
+  --color-primary: #2563eb;
+  --color-primary-hover: #3b82f6;
+  --color-primary-text: #ffffff;
+  --color-danger: rgba(127, 29, 29, 0.3);
+  --color-danger-hover: #7f1d1d;
+  --color-ghost-hover: #27272a;
+}
+
+.theme-dark {
+  color-scheme: dark;
+  --color-bg: #09090b;
+  --color-surface: #121214;
+  --color-surface-2: #18181b;
+  --color-border: #27272a;
+  --color-text: #e4e4e7;
+  --color-text-muted: #a1a1aa;
+  --color-primary: #2563eb;
+  --color-primary-hover: #3b82f6;
+  --color-primary-text: #ffffff;
+  --color-danger: rgba(127, 29, 29, 0.3);
+  --color-danger-hover: #7f1d1d;
+  --color-ghost-hover: #27272a;
+}
+
+.theme-light {
+  color-scheme: light;
+  --color-bg: #f4f4f5;
+  --color-surface: #ffffff;
+  --color-surface-2: #f4f4f5;
+  --color-border: #e4e4e7;
+  --color-text: #18181b;
+  --color-text-muted: #52525b;
+  --color-primary: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-primary-text: #ffffff;
+  --color-danger: rgba(220, 38, 38, 0.15);
+  --color-danger-hover: #dc2626;
+  --color-ghost-hover: #e4e4e7;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* React Flow Controls 暗色模式适配 */
+.theme-dark .react-flow__controls {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.theme-dark .react-flow__controls-button {
+  background: #27272a;
+  border: 1px solid #3f3f46;
+  fill: #e4e4e7;
+  color: #e4e4e7;
+}
+
+.theme-dark .react-flow__controls-button:hover {
+  background: #3f3f46;
+}
+
+.theme-dark .react-flow__controls-button svg {
+  fill: #e4e4e7;
+}
